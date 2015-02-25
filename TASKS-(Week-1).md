@@ -1,11 +1,11 @@
 # Tasks for Week 1
 
 Blade
-* 
+
 Lotanna
-* 
+
 Cameron
-* 
+
 Matthan
 * Install Ubuntu on NUC **(DONE)**
 * Discuss with Cameron on how to format the save data (NOT DONE)

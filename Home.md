@@ -9,3 +9,7 @@ Our team members are as follows:
 * Lotanna Agbasi, specializing in power systems
 * Cameron Chollett, specializing in backscatter/imaging
 * Matthan Myers, specializing in software/servers/data storage
+
+Our team is being advised by:
+* Dr. Gregory Huff, see http://engineering.tamu.edu/electrical/people/ghuff
+* Dr. Jean-Francois Chamberland-Tremblay, see http://www.ece.tamu.edu/~chmbrlnd/

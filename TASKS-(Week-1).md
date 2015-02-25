@@ -8,6 +8,6 @@ Cameron
 
 Matthan
 * Install Ubuntu on NUC **(DONE)**
-* Discuss with Cameron on how to format the save data (NOT DONE)
-* _Also_ installed MySQL on NUC
-* _Also_ installed MySQL Workbench on NUC (MySQL GUI)
+* Discuss with Cameron on how to format the save data **(NOT DONE)**
+* _Also_ installed MySQL on NUC **(DONE)**
+* _Also_ installed MySQL Workbench on NUC (MySQL GUI) **(DONE)**

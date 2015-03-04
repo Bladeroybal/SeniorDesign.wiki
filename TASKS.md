@@ -20,6 +20,8 @@ Blade
 Lotanna
 
 Cameron
+* Download Python and complete the tutorial
+* Upload, display and filter an image in Python 
 
 Matthan
 * Install Ubuntu on NUC **(DONE)**

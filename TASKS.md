@@ -1,3 +1,14 @@
+# Tasks for Week 2
+
+Blade
+
+Lotanna
+
+Cameron
+
+Matthan
+* Search for appropriate RC vehicles **(DONE)**
+
 # Tasks for Week 1
 
 Blade

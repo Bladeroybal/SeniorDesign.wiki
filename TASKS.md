@@ -8,6 +8,7 @@ Cameron
 
 Matthan
 * Search for appropriate RC vehicles **(DONE)**
+* Begin on database schema
 
 # Tasks for Week 1
 

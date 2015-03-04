@@ -5,6 +5,9 @@ Blade
 Lotanna
 
 Cameron
+*Fix issues with modules in Python
+*Create a Python file to upload an image, create an array for the image, and alter the image using scipy and numpy
+*Create a Python file to upload 2D data points and to create a plot from the array 
 
 Matthan
 * Search for appropriate RC vehicles **(DONE)**

@@ -1,3 +1,15 @@
+# Tasks for Week 3
+
+Blade
+
+Lotanna
+
+Cameron
+*  
+
+Matthan
+* Setup web server to save and transfer data between rover and where image will be created
+
 # Tasks for Week 2
 
 Blade

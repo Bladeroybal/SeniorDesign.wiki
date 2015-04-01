@@ -1,6 +1,7 @@
-This will contain my horn antenna notes upon completion
 
-**Composition of Soils in Texas** courtesy of [TAMU soildata for Brazos County](http://soildata.tamu.edu/county.htm#a-b)
+Composition of Soils in Texas
+---
+ courtesy of [TAMU soildata for Brazos County](http://soildata.tamu.edu/county.htm#a-b)
 * Fine, smectitic, thermic, clayey
 * Claypan Area
 
@@ -19,7 +20,8 @@ This will contain my horn antenna notes upon completion
 
 **Proposed Dielectric Constant:** 12
 
-**Resources**
+Resources
+---
 
 (1) Pictures from an UWB antenna book (in RF/pictures)
 
@@ -33,19 +35,25 @@ This will contain my horn antenna notes upon completion
 
 The three books not highlighted came from Evans Library.
 
-**Rectangular Waveguide using dielectric constant = 12**
+Rectangular Waveguide using dielectric constant = 12
+---
+
 Excel sheet used for measurements in RF folder and used calculated using cutoff frequency of TE10 mode
 
 a = 1/(f*2*sqrt(ue))
 
-Dimensions are ~ 43cm long x 21.5 cm high
+Dimensions are ~ **43.3 cm long x 21.6 cm high**
 
 Actual: a= 43.282cm, b= 21.641cm
 
-**Horn Antenna**
+Horn Antenna
+---
+
 To Be Completed. Using equations from (3)
 
-**Horn Fed Bowtie Antenna**
+Horn Fed Bowtie Antenna
+---
+
 This information came from book (4) and includes a fully polarimetric dielectric loaded horn antenna feeding a boy tie antenna. A prototype was included in the work for a dielectric of 5. This prototype's purpose was most likely used for projects concerning cement. Complete analysis begins on page 22. Diagrams and tables on page 42.
 
 | plate ange                         | 11.5 deg                              |

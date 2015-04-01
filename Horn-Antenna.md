@@ -25,13 +25,15 @@ Resources
 
 (1) Pictures from an UWB antenna book (in RF/pictures)
 
-(2) [Ground Penetrating Radar 2nd Edition - David Daniels] (http://fivedots.coe.psu.ac.th/Software.coe/mit/Ground%20Penetrating%20Radar.pdf)
+(2) [PDF notes of Horn Antenna Lecture](http://www.ece.mcmaster.ca/faculty/nikolova/antenna_dload/current_lectures/L18_Horns.pdf)
 
-(3) Modern Antenna Design - Milligan
+(3) [Ground Penetrating Radar 2nd Edition - David Daniels] (http://fivedots.coe.psu.ac.th/Software.coe/mit/Ground%20Penetrating%20Radar.pdf)
 
-(4) Development of four novel UWB antennas assisted by FDTD method Design and Optimization - Kwan-ho Lee
+(4) Modern Antenna Design - Milligan
 
-(5) Solid Dielectric Horn Antennas - Carlos Salema, Carlos Fernandes, Rama Kant Jha
+(5) Development of four novel UWB antennas assisted by FDTD method Design and Optimization - Kwan-ho Lee
+
+(6) Solid Dielectric Horn Antennas - Carlos Salema, Carlos Fernandes, Rama Kant Jha
 
 The three books not highlighted came from Evans Library.
 

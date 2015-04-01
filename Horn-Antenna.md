@@ -20,11 +20,16 @@ This will contain my horn antenna notes upon completion
 **Proposed Dielectric Constant:** 12
 
 **Resources**
-1 Pictures from an UWB antenna book (in RF/pictures)
-2 [Ground Penetrating Radar 2nd Edition - David Daniels] (http://fivedots.coe.psu.ac.th/Software.coe/mit/Ground%20Penetrating%20Radar.pdf)
-3 Modern Antenna Design - Milligan
-4 Development of four novel UWB antennas assisted by FDTD method Design and Optimization - Kwan-ho Lee
-5 Solid Dielectric Horn Antennas - Carlos Salema, Carlos Fernandes, Rama Kant Jha
+
+(1) Pictures from an UWB antenna book (in RF/pictures)
+
+(2) [Ground Penetrating Radar 2nd Edition - David Daniels] (http://fivedots.coe.psu.ac.th/Software.coe/mit/Ground%20Penetrating%20Radar.pdf)
+
+(3) Modern Antenna Design - Milligan
+
+(4) Development of four novel UWB antennas assisted by FDTD method Design and Optimization - Kwan-ho Lee
+
+(5) Solid Dielectric Horn Antennas - Carlos Salema, Carlos Fernandes, Rama Kant Jha
 
 The three books not highlighted came from Evans Library.
 

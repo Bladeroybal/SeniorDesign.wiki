@@ -5,7 +5,7 @@ Blade
 Lotanna
 
 Cameron
-*  Start the final coding for the project.  Create a fetch to request data from the HTTP server.  Once the data is obtained, the code will display the data and begin the first Fast Fourier Transform.  The data will then be graphed to display the FFT of the data on a 2D plane.  
+*  Start the final coding for the project.  Create a fetch to request data from the HTTP server.  Once the data is obtained, write the code to take the Fast Fourier Transform of the data and to display the FFT of the data in a 2D graph.  
 
 Matthan
 * Setup web server to save and transfer data between rover and where image will be created

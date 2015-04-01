@@ -1,3 +1,11 @@
+Notes and Deliverables for next week
+---
+* sectoral horn design is what we're using.
+* Learn FTDT
+* Would give us real data.
+* Great for testing. Great resolution (better than real data)
+* Cameron can use it to sample it.
+* XFDT is the program that I would be using. Learn it. Figure it out. Not trivial. I can figure it out though no problem
 
 Composition of Soils in Texas
 ---

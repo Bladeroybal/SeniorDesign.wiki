@@ -1,3 +1,9 @@
+*Links found to cool stuff*
+* http://www.jpier.org/PIER/pier50/09.0406102.Uduwawala.NFG.pdf
+
+
+
+
 Notes and Deliverables for next week
 ---
 * sectoral horn design is what we're using.

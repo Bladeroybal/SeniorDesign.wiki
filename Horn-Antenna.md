@@ -51,7 +51,7 @@ Resources
 
 The three books not highlighted came from Evans Library.
 
-Rectangular Waveguide using dielectric constant = 12
+Rectangular Waveguide using dielectric constant = 12 @ 100MHz
 ---
 
 Excel sheet used for measurements in RF folder and used calculated using cutoff frequency of TE10 mode
@@ -65,7 +65,24 @@ Actual: a= 43.282cm, b= 21.641cm
 Horn Antenna
 ---
 
-To Be Completed. Using equations from (3)
+Using Figure 7-3 from (3) Page 182: E-plane universal pattern of a rectangular horn, TE10 mode.
+
+Using H/(lambda)*sin(theta) = 1.5
+
+S = 0.5
+
+Relative Field Strength = 0.6
+
+S = H^2/(8*lambda*R)
+
+solved for R using desired S I want and plugged into H/(lambda)*sin(theta)=1.5
+
+Sin(theta) = 7500/sqrt(R)
+
+I attempted an angle of 30 degrees and got a huge number. Are my dimensions off, or did I mess up elsewhere?
+
+
+
 
 Horn Fed Bowtie Antenna
 ---

@@ -7,11 +7,11 @@
 Notes and Deliverables for next week
 ---
 * sectoral horn design is what we're using.
-* Learn FTDT
+* Learn FDTD
 * Would give us real data.
 * Great for testing. Great resolution (better than real data)
 * Cameron can use it to sample it.
-* XFDT is the program that I would be using. Learn it. Figure it out. Not trivial. I can figure it out though no problem
+* XFDTD is the program that I would be using. Learn it. Figure it out. Not trivial. I can figure it out though no problem
 
 Composition of Soils in Texas
 ---
@@ -81,8 +81,7 @@ Sin(theta) = 7500/sqrt(R)
 
 I attempted an angle of 30 degrees and got a huge number. Are my dimensions off, or did I mess up elsewhere?
 
-
-
+Knowing the angle and the value of b from the waveguide I was going to do. sin(theta)=(0.5*b)/R2. Solving for R2, I could do R-R2 to find the actual length sticking out of the end of the waveguide.
 
 Horn Fed Bowtie Antenna
 ---

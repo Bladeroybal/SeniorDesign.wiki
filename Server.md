@@ -1,3 +1,23 @@
 Server
 ---
-The server is based on Apache 2.4.12 for Ubuntu and was placed on an Intel NUC, which runs when the computer is booted up. The idea is, every time we get data, we put it onto a SQL Database running locally on the NUC. When the mission is over and all of the data has successfully been put into the database, the NUC will place the .db file into Apache's root folder, which is visible and accessible via the server, which can then be pulled from for processing.
+**Premise**
+
+The server is based on Apache 2.4.12 for Ubuntu and was placed on an Intel NUC, which runs when the computer is booted up. The idea is, every time we get data, we put it onto a SQL Database running locally on the NUC. When the mission is over and all of the data has successfully been put into the database, the NUC will place the .db file into Apache's root folder, which is visible and accessible via the server, which can then be pulled from for processing. It is currently viewable at 72.47.166.105:8080, but only when it's online.
+
+**Steps for Setup**
+
+* Installed necessary files, including SQL and Apache. This was done using simple `sudo apt-get install mysql-server` and `sudo apt-get install apache2` commands in the shell.
+* The SQL code has already been written by Cameron, but will change if needed based on the real world data. Since these will be the same since it's using the same data, we will be collaborating on how to do this code.
+* To make the server publicly available, I port forwarded the router to my server on port 8080.
+* Once the server was going, it was only a matter of slapping together the ugliest but simplest front page you've ever seen. The .db files are accessible on 72.47.166.105:8080/data.
+* The next step will be to write a script that will save all of the data to the SQL server and place it into the Apache root folder, then, when it detects a connection, will boot up the server so the data can be accessed.
+
+**Questions/Concerns**
+
+* In certain situations/areas, including school routers, we won't be able to port forward and therefore the data won't be accessible. We will have to use our own router or set up a wifi hotspot with cellular data, but then the domain/IP address will also change. This will mean we'll have to manually enter the IP address each time we upload from a different location.
+* Cameron's code is based on pull requests and not push requests from my server. This means that Cameron will have to pull at a specific time (when it's connected and finished saving to a .db file) or else he won't get any data returned from the server, or even worse, get the wrong data entirely.
+
+**Other Comments**
+
+* Note that SQL and Apache are all run using their default settings. There was simply no reason to change it.
+* I used port 8080 because Suddenlink blocks any incoming requests on port 80, along with several other commonly used ports. This took a lot longer than I wanted it to, mainly because I had to do a lot of extra work to even access my router (it's made by Apple, if that's any indicator.)

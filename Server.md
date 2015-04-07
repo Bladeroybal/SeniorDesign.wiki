@@ -1,0 +1,3 @@
+Server
+---
+The server is based on Apache 2.4.12 for Ubuntu and was placed on an Intel NUC, which runs when the computer is booted up. The idea is, every time we get data, we put it onto a SQL Database running locally on the NUC. When the mission is over and all of the data has successfully been put into the database, the NUC will place the .db file into Apache's root folder, which is visible and accessible via the server, which can then be pulled from for processing.

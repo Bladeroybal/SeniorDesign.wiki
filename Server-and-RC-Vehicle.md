@@ -35,3 +35,7 @@ Our idea for the project includes remotely directing the RC Vehicle by using a c
 **Questions/Concerns**
 
 **Other Comments**
+
+**Working Demo**
+
+* When finished, I'll post a link to a video demonstrating the working remotely controlled vehicle.

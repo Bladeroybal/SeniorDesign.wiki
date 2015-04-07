@@ -26,15 +26,19 @@ RC Vehicle/ArduRover
 ---
 **Premise**
 
-Our idea for the project includes remotely directing the RC Vehicle by using a computer. Therefore, we decided on using ArduRover, which utilizes open source software and a GPS module/Autopilot module, because it is proven to work. All of its relevant information is viewable [here](http://rover.ardupilot.com/).
+Our idea for the project includes remotely directing the RC Vehicle by using a computer. Therefore, we decided on using ArduRover, which utilizes open source software and a GPS module/Autopilot module, because it is proven to work. All of its relevant information can be seen [here](http://rover.ardupilot.com/).
 
 **Steps for Setup**
 
-* [View their step by step instructions.](http://rover.ardupilot.com/wiki/apmrover-setup/)
+* [View ArduRover's step by step instructions.](http://rover.ardupilot.com/wiki/apmrover-setup/)
 
 **Questions/Concerns**
 
+* This part of the project, if nothing else, will serve as a proof of concept. We have concerns stemming from the RC car itself and whether it will be capable of fulfilling the role we want it to. If it ends up not being compatible and the need for a more specific RC vehicle arises, we can still say that we have an RC vehicle capable of being controlled through a computer which we can show on demo day.
+
 **Other Comments**
+
+* The APM I'm working with is a Pixhawk. Not sure what the GPS module is, I'll check when I get home.
 
 **Working Demo**
 

@@ -21,3 +21,17 @@ The server is based on Apache 2.4.12 for Ubuntu and was placed on an Intel NUC, 
 
 * Note that SQL and Apache are all run using their default settings. There was simply no reason to change it.
 * I used port 8080 because Suddenlink blocks any incoming requests on port 80, along with several other commonly used ports. This took a lot longer than I wanted it to, mainly because I had to do a lot of extra work to even access my router (it's made by Apple, if that's any indicator.)
+
+RC Vehicle/ArduRover
+---
+**Premise**
+
+Our idea for the project includes remotely directing the RC Vehicle by using a computer. Therefore, we decided on using ArduRover, which utilizes open source software and a GPS module/Autopilot module, because it is proven to work. All of its relevant information is viewable [here](http://rover.ardupilot.com/).
+
+**Steps for Setup**
+
+* [View their step by step instructions.](http://rover.ardupilot.com/wiki/apmrover-setup/)
+
+**Questions/Concerns**
+
+**Other Comments**

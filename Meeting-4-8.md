@@ -20,7 +20,7 @@ Matthan
 
 Cameron
 ---
-* 
+* Contact TTI and companies to ask for data for analysis
 * 
 * 
 * 

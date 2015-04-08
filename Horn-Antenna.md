@@ -1,10 +1,12 @@
 *Links found to cool stuff*
 * http://www.jpier.org/PIER/pier50/09.0406102.Uduwawala.NFG.pdf
 
+Notes and Deliverables for next week (4/8-4/15)
+---
+* To be filled in
 
 
-
-Notes and Deliverables for next week
+Notes and Deliverables for next week (4/1-4/8)
 ---
 * sectoral horn design is what we're using.
 * Learn FDTD

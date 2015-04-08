@@ -1,3 +1,13 @@
+# Tasks for Week 4
+Blade
+
+Lotanna
+
+Cameron
+*Find a way to imitate radar data signal using Python.  The data should produce two sinusoidal signals, delayed by a time factor to be sampled and used to obtain data for image processing. 
+
+Matthan
+
 # Tasks for Week 3
 
 Blade

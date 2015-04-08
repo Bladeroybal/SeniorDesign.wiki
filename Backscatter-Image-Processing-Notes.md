@@ -7,4 +7,4 @@ Most Recent Notes on Imitating GPR Data
 
 Server Request Notes
 
-*http://docs.python-requests.org/en/latest/user/quickstart/
+*  http://docs.python-requests.org/en/latest/user/quickstart/

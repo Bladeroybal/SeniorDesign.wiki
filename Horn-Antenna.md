@@ -5,6 +5,26 @@ Lab Time Reattempt at Horn Antenna (4/10)
 ---
 * Found [this documentation](https://smartech.gatech.edu/bitstream/handle/1853/34414/PG_TR_040813_YL.pdf)
 
+*Wavelength*
+
+lambda=c/f or 1/(f*sqrt(u*e))
+
+100MHz in Free Space = 3m
+
+100MHz with Er=12: 0.8654m
+
+*Equations*
+
+From Document
+
+*Results*
+
+a=43.282cm, b = 21.641cm (From Rectangular Waveguide section below)
+
+Doc states A=2a, B=2b: A=86.564cm, B=43.282cm
+
+Gain @ 100MHz in Er=12, Aperture Efficiency=0.51 (standard?), AB dimensions: 3.206 dBi
+
 
 
 Notes and Deliverables for next week (4/8-4/15)

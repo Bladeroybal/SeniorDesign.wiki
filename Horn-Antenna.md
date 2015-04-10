@@ -1,6 +1,12 @@
 *Links found to cool stuff*
 * http://www.jpier.org/PIER/pier50/09.0406102.Uduwawala.NFG.pdf
 
+Lab Time Reattempt at Horn Antenna (4/10)
+---
+* Found [this documentation](https://smartech.gatech.edu/bitstream/handle/1853/34414/PG_TR_040813_YL.pdf)
+
+
+
 Notes and Deliverables for next week (4/8-4/15)
 ---
 * To be filled in

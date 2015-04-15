@@ -1,3 +1,13 @@
+# Tasks for Week 5
+Blade
+
+Lotanna
+
+Cameron
+* Speak with TTI regarding GPR data.  Finish point-target-response coding to exemplify how radar works.  
+
+Matthan
+
 # Tasks for Week 4
 Blade
 

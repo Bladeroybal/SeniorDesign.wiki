@@ -3,7 +3,7 @@ Blade
 * Waiting to hear from Huff
 * Redo with dielectric for sand
 * Calculate thickness
-* 
+* **Make antenna smaller** (Use higher frequency)
 * 
 * 
 * 
@@ -33,7 +33,7 @@ Cameron
 * Not make it overly difficult. Use in real life situation? most likely not. Just have a different density thing in a sand box
 * Make it simple. Top down view of what we're trying to infer
 * 
-* 
+* Find a way to get clean data. Don't use TTI data.
 
 Lotanna
 ---

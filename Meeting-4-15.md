@@ -46,3 +46,4 @@ Lotanna
 * Not that far off. Looking good!
 * No real logistical problem. Makes engineering sense
 * Documentation-wise it's good. Add more documentation
+* Deliverable **Docking Station**

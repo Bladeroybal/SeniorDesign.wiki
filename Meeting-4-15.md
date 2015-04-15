@@ -22,7 +22,7 @@ Matthan
 * Don't arduino have battery packs? Look into it. [Maybe this?](http://www.instructables.com/id/Powering-Arduino-with-a-Battery/)
 * GPS has to be fixed first
 * **SUNDAY:** Demo to us (record it's footage). Parking lot or large field.
-* 
+* Put a phone with a running app running on the car. Show it takes same path as waypoints
 
 Cameron
 ---

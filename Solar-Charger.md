@@ -11,14 +11,15 @@ Potential Deliverables for Week of April 13
 
 |              | Charging Current (mA) | Solar Panel Voltage (V) |
 |--------------|-----------------------|-------------------------|
-|              | 2                     | .72                     |
-| Sat 11, 10am | 1.2                   | .6                      |
+|              | 2                     | 0.72                    |
+| Sat 11, 10am | 1.2                   | 0.6                     |
 | Sat 11, 12pm | 1                     | 7.25                    |
 | Sat 11, 1pm  | 2.35                  | 9.1                     |
 | Mon 13, 11am | 15                    | 9                       |
 | Mon 13, 1pm  | 80                    | 8.3                     |
 
 Battery Ratings:
+---
 
 NiMH 2.4V (2 1.2V AA batteries in series), 2300mAh current rating
 
@@ -37,6 +38,7 @@ Trickle Charging charges the battery with a charge current between 2.5% and 10% 
 Charging current should be between 57.5mAh and 230mAh.
 
 Solar Cell Ratings:
+---
 
 6V, 1.8W, with a 300mA current at peak power
 
@@ -47,6 +49,7 @@ current requirements. Assuming the solar panel is not always operating at ideal 
 current is going to be lower than the rated 300mA most of the time.
 
 Calculations to determine charge time:
+---
 
 Pre-Measurement Calculation
 

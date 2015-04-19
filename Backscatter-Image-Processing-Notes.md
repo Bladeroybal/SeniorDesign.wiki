@@ -1,3 +1,11 @@
+#  Data Handling 
+After the talk with TTI, it was clear that data being stored onto the Nuc and transferred to the server would be file type (.DZT). This is significantly different than before, where the software side was designed to pull the contents of a text file off the server.  These DZT files may only be opened using the GPR proprietary software.  Therefore, the files must be downloaded from the server onto the local computer to be opened using software such as Radan.  
+
+I decided to alter the Python code that is designated to pull the data from the server into use on the local computer.  The new purpose is to constantly check the server for any updated files while the RC vehicle is finishing up collecting data.  Once the RC vehicle has reached a Wifi where the Nuc can offload the data, the Python code will show an update in the URLs on the server.  At this point, the while loop will be halted and the new file will be downloaded for use on the local computer.  
+
+__  Technical Specifics of Code
+
+
 #  Discussion with Texas A&M Transportation Institute 
 On Monday, April 4th, I met with Tom Scullion and other members of TTI to discuss GPR data.  I was hoping to obtain a data set from a previous job in order to understand what kind of data we will be dealing with. Unfortunately, the only data that Lee could give me was in the GSSI format and requires their software to open.  Therefore, in order to use this data at all or in the future when we purchase a GSSI radar unit (Tom recommended the GSSI unit for our project specifications), we will have to use the data processing software and my unit will not have too much coding.  This poses a great problem for my section because according to TTI, the processing software is too difficult to create by myself given the collected data from a GPR unit that is commercially bought. 
 

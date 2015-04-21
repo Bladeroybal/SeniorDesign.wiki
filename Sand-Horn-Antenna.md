@@ -30,43 +30,22 @@ Gain @ 100MHz in Er=12, Aperture Efficiency=0.51 (standard?), AB dimensions: **3
 
 Composition of Soils in Texas
 ---
- courtesy of [TAMU soildata for Brazos County](http://soildata.tamu.edu/county.htm#a-b)
-* Fine, smectitic, thermic, clayey
-* Claypan Area
-
 
 **Permittivity of Soils**
 * Dry sand	3-5
 
 **Proposed Dielectric Constant:** 5
 
-Resources
----
-
-(1) Pictures from an UWB antenna book (in RF/pictures)
-
-(2) [PDF notes of Horn Antenna Lecture](http://www.ece.mcmaster.ca/faculty/nikolova/antenna_dload/current_lectures/L18_Horns.pdf)
-
-(3) [Ground Penetrating Radar 2nd Edition - David Daniels] (http://fivedots.coe.psu.ac.th/Software.coe/mit/Ground%20Penetrating%20Radar.pdf)
-
-(4) Modern Antenna Design - Milligan
-
-(5) Development of four novel UWB antennas assisted by FDTD method Design and Optimization - Kwan-ho Lee
-
-(6) Solid Dielectric Horn Antennas - Carlos Salema, Carlos Fernandes, Rama Kant Jha
-
-The three books not highlighted came from Evans Library.
-
-Rectangular Waveguide using dielectric constant = 12 @ 100MHz
+Rectangular Waveguide using dielectric constant = 5 @ 300MHz
 ---
 
 Excel sheet used for measurements in RF folder and used calculated using cutoff frequency of TE10 mode
 
 a = 1/(f*2*sqrt(ue))
 
-Dimensions are ~ **43.3 cm long x 21.6 cm high**
+Dimensions are ~ **22.3 cm long x 11.2 cm high**
 
-Actual: a= 43.282cm, b= 21.641cm
+Actual: a= 22.35cm, b= 11.17cm
 
 Horn Antenna
 ---

@@ -1,9 +1,17 @@
+Morsy
+---
+* Blade - finished horn antenna
+* Cameron - 3d image of radar process
+* Matthan - video of working ardurover
+* Lotanna - docking and charging station
+
+
 Blade
 ---
-* Redid design
-* 
-* 
-* 
+* Redid design. [Sand Horn Antenna](https://github.com/Bladeroybal/SeniorDesign/wiki/Sand-Horn-Antenna)
+* Use network analyzer to measure performance of antenna
+* If we get junk (not good signal) amplify on transmit side
+* 1mW output power, most likely may need amplifier
 * 
 * 
 * 
@@ -14,28 +22,32 @@ Matthan
 * It's working. Guided stuff works with providing GPS waypoints
 * Battery - ended using an adapter. Works
 * Going to start a shell script for server to take data from GPR and put in proper folder 
-* 
-* 
+* Work now with Portable Network Analyzer
+* Reach out to Sam about Russell, those guys, interfaced with Portable Network Analyzer
 * 
 
 Cameron
 ---
 * After figuring out it's not just plain data, and it will be a file set
-* 
-* 
-* 
+* Working now on Portable Network Analyzer
+* Go to KeySite and look at remote access. Will give set of commands
+* Stay on track. Just get feedback of flat object. 
+* Look for python library for portable network analyzer
 * 
 * 
 * 
 
 Lotanna
 ---
+* Two weeks ago finished small scale charger for battery
+* Building docking station
+* When car backs into station, auto charging
+* How exactly it will work is due
+* Plans on building whole thing to interface with car this week
+* How are we going to automate the docking?
+* Need to have a sketchup. Bring in the mockup prototype before next week
 * 
-* 
-* 
-* 
-* 
-* 
+*
 
 
 Dr. Huff

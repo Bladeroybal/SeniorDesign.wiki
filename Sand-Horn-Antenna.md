@@ -47,23 +47,3 @@ Dimensions are ~ **22.3 cm long x 11.2 cm high**
 
 Actual: a= 22.35cm, b= 11.17cm
 
-Horn Antenna
----
-
-Using Figure 7-3 from (3) Page 182: E-plane universal pattern of a rectangular horn, TE10 mode.
-
-Using H/(lambda)*sin(theta) = 1.5
-
-S = 0.5
-
-Relative Field Strength = 0.6
-
-S = H^2/(8*lambda*R)
-
-solved for R using desired S I want and plugged into H/(lambda)*sin(theta)=1.5
-
-Sin(theta) = 7500/sqrt(R)
-
-I attempted an angle of 30 degrees and got a huge number. Are my dimensions off, or did I mess up elsewhere?
-
-Knowing the angle and the value of b from the waveguide I was going to do. sin(theta)=(0.5*b)/R2. Solving for R2, I could do R-R2 to find the actual length sticking out of the end of the waveguide.

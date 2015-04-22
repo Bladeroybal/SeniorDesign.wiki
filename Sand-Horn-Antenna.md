@@ -11,9 +11,9 @@ Changes include:
 
 lambda=c/f or 1/(f*sqrt(u*e))
 
-100MHz in Free Space = **3m**
+300MHz in Free Space = **1m**
 
-100MHz with Er=12: **0.8654m**
+100MHz with Er=5: **0.4469m**
 
 *Equations*
 
@@ -21,11 +21,11 @@ From Document
 
 *Results*
 
-a=43.282cm, b = 21.641cm (From Rectangular Waveguide section below)
+a=22.35cm, b = 11.17cm (From Rectangular Waveguide section below)
 
-Doc states A=2a, B=2b: **A=86.564cm, B=43.282cm**
+Doc states A=2a, B=2b: **A=44.7cm, B=22.34cm**
 
-Gain @ 100MHz in Er=12, Aperture Efficiency=0.51 (standard?), AB dimensions: **3.206 dBi**
+Gain @ 300MHz in Er=5, Aperture Efficiency=0.51 (standard?), AB dimensions: **3.206 dBi**
 
 
 Composition of Soils in Texas

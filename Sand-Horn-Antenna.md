@@ -27,7 +27,7 @@ Doc states A=2a, B=2b: **A=44.7cm, B=22.34cm**
 
 Gain @ 300MHz in Er=5, Aperture Efficiency=0.51 (standard?), AB dimensions: **3.204 dBi**
 
-Bandwidth: 169.4% according to this [website] (http://www.antenna-theory.com/basics/bandwidth.php)
+Bandwidth: **169.4%** according to this [website] (http://www.antenna-theory.com/basics/bandwidth.php)
 
 
 Composition of Soils in Texas

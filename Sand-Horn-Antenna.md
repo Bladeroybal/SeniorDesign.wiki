@@ -25,7 +25,7 @@ a=22.35cm, b = 11.17cm (From Rectangular Waveguide section below)
 
 Doc states A=2a, B=2b: **A=44.7cm, B=22.34cm**
 
-Gain @ 300MHz in Er=5, Aperture Efficiency=0.51 (standard?), AB dimensions: **3.206 dBi**
+Gain @ 300MHz in Er=5, Aperture Efficiency=0.51 (standard?), AB dimensions: **3.204 dBi**
 
 
 Composition of Soils in Texas

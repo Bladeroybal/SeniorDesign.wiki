@@ -13,7 +13,7 @@ lambda=c/f or 1/(f*sqrt(u*e))
 
 300MHz in Free Space = **1m**
 
-100MHz with Er=5: **0.4469m**
+300MHz with Er=5: **0.4469m**
 
 *Equations*
 

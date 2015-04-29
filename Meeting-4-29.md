@@ -1,6 +1,8 @@
 Blade
 ---
-* 
+* Print a 1:10 model of the antenna 
+* Very small scaled version w/ a receive and transmit
+* Put on plexiglass
 * 
 * 
 * 

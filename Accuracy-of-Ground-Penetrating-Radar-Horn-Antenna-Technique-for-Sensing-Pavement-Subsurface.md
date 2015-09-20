@@ -1,0 +1,5 @@
+Accuracy of Ground Penetrating Radar Horn-Antenna Technique for Sensing Pavement Subsurface
+
+GPR can be described as a remote sensing system that emits a short pulse of electromagnetic energy, which is radiated into the pavement subsurface. For pavement evaluation purposes air-coupled and ground-coupled antenna systems are used. In the air-coupled systems, the antennas are suspended above the pavement surface for operation at driving speeds (up to approximately 80 Km/h). The drawback being that penetration depth is limited. In the ground-coupled systems, the antennas rest on the pavement surface for better signal penetration into the pavement structure; however, operational speeds are limited. The general rule is that the higher the GPR operating frequency, the higher the resolution and the smaller the depth of investigation [2]
+
+##See Section 2 of PDF UPLOADED IN NOTES

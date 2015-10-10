@@ -38,8 +38,8 @@ Our idea for the project includes remotely directing the RC Vehicle by using a c
 
 **Other Comments**
 
-* The APM I'm working with is a Pixhawk. Not sure what the GPS module is, I'll check when I get home.
+The GPS module is a 3DR UBlox Module.
 
-**Working Demo**
+**Status**
 
-* When finished, I'll post a link to a video demonstrating the working remotely controlled vehicle.
+* The final product had some unforeseeable issues I couldn't fix. The steering servo was stuck turning right and thus the car was continuously doing circles. The issue is hopefully with the car (being that it was an old junk car we found in storage), as the other option is that the Pixhawk is fried, meaning that's an expensive part to replace.

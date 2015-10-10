@@ -38,7 +38,7 @@ Our idea for the project includes remotely directing the RC Vehicle by using a c
 
 **Other Comments**
 
-The GPS module is a 3DR UBlox Module.
+* The GPS module is a 3DR UBlox Module.
 
 **Status**
 

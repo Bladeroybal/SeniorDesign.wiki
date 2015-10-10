@@ -43,3 +43,7 @@ Our idea for the project includes remotely directing the RC Vehicle by using a c
 **Status**
 
 * The final product had some unforeseeable issues I couldn't fix. The steering servo was stuck turning right and thus the car was continuously doing circles. The issue is hopefully with the car (being that it was an old junk car we found in storage), as the other option is that the Pixhawk is fried, meaning that's an expensive part to replace.
+
+UPDATE
+---
+Due to time constraints, we had to drop the use of the car. We will solely be focusing on GPR.
